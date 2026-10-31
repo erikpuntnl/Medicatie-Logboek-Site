@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacyverklaring Rtd Radio</title>
+<meta name="description" content="Privacyverklaring van de app Rtd Radio.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w">
+<h1>Privacyverklaring</h1>
+<p>Rtd Radio</p>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="voorwaarden.html">Voorwaarden</a></nav>
+</div></header>
+<main>
+<p><em>Laatst bijgewerkt: 31 oktober 2026</em></p>
+
+<h2>Kort gezegd</h2>
+<div class="card">
+De app bewaart je gegevens alleen op je eigen telefoon. De maker ontvangt niets: geen zenders, geen nummers, geen gebruiksstatistieken en geen advertentiegegevens. Er is geen account bij de maker. De app bevat geen advertenties, analysediensten of trackers.
+</div>
+
+<h2>Welke gegevens de app bewaart</h2>
+<p>Op je telefoon, in de opslag van de app:</p>
+<ul>
+<li>je zenders (naam, stream-adres, logo, groep, favoriet);</li>
+<li>nummers die je bewaart, en een lijst van de laatst gedraaide nummers (maximaal 500);</li>
+<li>je wekkers en instellingen.</li>
+</ul>
+<p>Wachtwoorden en inlogsleutels (voor Spotify, je netwerkschijf en Home Assistant) worden versleuteld bewaard met een sleutel in de beveiligde opslag van Android.</p>
+
+<h2>Verbindingen die de app maakt</h2>
+<ul>
+<li><strong>Radiozenders:</strong> de app haalt de stream rechtstreeks op bij de server van de zender, net als elke andere radiospeler. Die server ziet daardoor je IP-adres.</li>
+<li><strong>Zenders en logo's zoeken:</strong> als je een zender online zoekt of ontbrekende logo's laat aanvullen, stuurt de app de zendernaam naar de openbare database <a href="https://www.radio-browser.info">radio-browser.info</a>.</li>
+<li><strong>Hoes en speelduur:</strong> om de albumhoes en lengte van een nummer te tonen, stuurt de app de artiest en titel van het nummer dat speelt naar de zoekdienst van Apple iTunes. Dit kun je uitzetten bij <em>Instellingen → Afspelen en geluid</em>.</li>
+<li><strong>Sonos:</strong> de app zoekt Sonos-speakers in je eigen thuisnetwerk en stuurt het stream-adres van de zender naar de speaker. Dit blijft binnen je eigen netwerk.</li>
+</ul>
+
+<h2>Spotify (alleen als je het koppelt)</h2>
+<p>Als je Spotify koppelt, log je in bij Spotify zelf; de app krijgt alleen een inlogsleutel. De app gebruikt die om bewaarde nummers op te zoeken in Spotify en ze in een playlist van jou te zetten (bereiken <code>playlist-modify-private</code>, <code>playlist-modify-public</code> en <code>playlist-read-private</code>). Daarvoor stuurt de app artiest en titel van het nummer naar Spotify. De koppeling kun je in de app verbreken en ook intrekken in je Spotify-account.</p>
+
+<h2>Back-ups, Home Assistant</h2>
+<ul>
+<li><strong>Back-ups</strong> gaan alleen naar een plek die jij kiest: een map op je telefoon of je eigen netwerkschijf (WebDAV).</li>
+<li><strong>Home Assistant:</strong> als je dit aanzet, stuurt de app wat er speelt (zender, artiest, titel) naar je eigen MQTT-broker in je eigen netwerk.</li>
+</ul>
+
+<h2>Toestemmingen</h2>
+<ul>
+<li><strong>Internet en netwerk:</strong> om radio te streamen en Sonos-speakers te vinden.</li>
+<li><strong>Meldingen en voorgronddienst:</strong> om te blijven spelen met het scherm uit en om de bediening in de melding te tonen.</li>
+<li><strong>Exacte wekkers:</strong> zodat de radiowekker op tijd afgaat.</li>
+</ul>
+<p>De app gebruikt geen locatie, microfoon, camera of contacten.</p>
+
+<h2>Bewaren en verwijderen</h2>
+<p>Je gegevens blijven bewaard tot je ze in de app verwijdert of de app verwijdert. Back-ups in je eigen map of op je netwerkschijf verwijder je daar zelf.</p>
+
+<h2>Contact</h2>
+<p>Vragen over deze verklaring? Stel ze via <a href="https://github.com/erikpuntnl/Medicatie-Logboek-Site/issues">GitHub</a>.</p>
+
+<footer>Deze verklaring kan worden aangepast als de app verandert. De datum bovenaan geeft de laatste wijziging aan.</footer>
+</main>
+</body>
+</html>
