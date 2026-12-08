@@ -14,7 +14,7 @@
 <nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="voorwaarden.html">Voorwaarden</a></nav>
 </div></header>
 <main>
-<p><em>Laatst bijgewerkt: 11 november 2026</em></p>
+<p><em>Laatst bijgewerkt: 9 december 2026</em></p>
 
 <h2>Kort gezegd</h2>
 <div class="card">
@@ -50,6 +50,15 @@ De app bewaart je gegevens alleen op je eigen telefoon. De maker ontvangt niets:
 
 <h2>Voorraadmail</h2>
 <p>Als je de voorraadmail aanzet, verstuurt de app een e-mail wanneer medicatie bijna op is. In die mail staan de namen, sterktes en voorraad van de betreffende medicijnen en, als je die hebt ingevuld, de gegevens van je apotheek en huisarts. De mail gaat via de uitgaande mailserver (SMTP) van je <em>eigen</em> e-mailaccount, over een versleutelde verbinding, naar het adres dat jij invult en eventueel een tweede adres voor een kopie. De maker ontvangt niets. Het wachtwoord van je mailaccount wordt versleuteld op je telefoon bewaard en gaat niet mee in back-ups.</p>
+
+<h2>Mantelzorger waarschuwen</h2>
+<p>Als je dit aanzet en vaste medicatie na de ingestelde tijd nog niet als ingenomen is geregistreerd, verstuurt de app een e-mail naar het adres van de mantelzorger dat jij invult. In die mail staan je naam (zoals ingevuld in de app), de geplande tijd en de namen, sterktes en hoeveelheden van de betreffende medicijnen. De mail gaat op dezelfde manier als de voorraadmail via je <em>eigen</em> uitgaande mailserver. De maker ontvangt niets.</p>
+
+<h2>Home Assistant</h2>
+<p>Als je een koppeling met Home Assistant instelt, stuurt de app bij een inname, een vergeten inname, bijna lege voorraad of een waarschuwing voor de mantelzorger een bericht naar <em>jouw</em> Home Assistant: via het webhook-adres dat jij invult en/of via de MQTT-server die jij invult. Het bericht bevat het soort gebeurtenis, de naam van de persoon in de app, de namen, sterktes en hoeveelheden van de medicijnen, het tijdstip en eventueel de voorraad. Je kiest zelf welke gebeurtenissen worden verstuurd. Het MQTT-wachtwoord wordt versleuteld op je telefoon bewaard en gaat niet mee in back-ups. De maker ontvangt niets.</p>
+
+<h2>Bijsluiter-links</h2>
+<p>De knoppen voor de bijsluiter openen apotheek.nl of het Farmacotherapeutisch Kompas in je browser, met de naam van het medicijn als zoekterm (bij apotheek.nl). Voor die websites gelden hun eigen privacyverklaringen.</p>
 
 <h2>Andere diensten</h2>
 <ul>
